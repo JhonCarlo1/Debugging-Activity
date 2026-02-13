@@ -1,0 +1,50 @@
+/* styles.css */
+
+/* FIX 1: Added missing opening { for body */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f2f2f2;
+    overflow-x: hidden;
+}
+
+/* FIX 2: Corrected heade to header */
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    padding: 10px;
+}
+
+/* FIX 3: Closed the main section rule properly */
+main section {
+    margin: 20px;
+}
+
+footer {
+    position: absolute;
+    bottom: 0; /* FIX 4: Added missing semicolon */
+    right: 0;
+    width: 100vw;
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    text-align: center; /* FIX 5: Added missing colon */
+}
